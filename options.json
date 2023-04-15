@@ -9,7 +9,8 @@
     "order": [
       "Home.md",
       "Configuration.md",
-      "Configuration:-Forms.md"
+      "Configuration:-Forms.md",
+      "Configuration:-Forms:-Data-formats.md"
     ]
   },
   "separator": ":-",
